@@ -1,0 +1,97 @@
+/* c:\My Folder\Project\Flight-Explorer-app\src\pages\AllBookings.css */
+.all-bookings-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  color: var(--text-main);
+}
+
+.all-bookings-header {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+.search-bar-container {
+  margin-bottom: 30px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 15px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background-color: var(--bg-section);
+  color: var(--text-main);
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.search-input:focus {
+  border-color: var(--primary);
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.2);
+}
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+.bookings-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--bg-section);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.bookings-table th,
+.bookings-table td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+
+.bookings-table th {
+  background-color: rgba(0, 0, 0, 0.2);
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.bookings-table td {
+  color: var(--text-main);
+}
+
+.booking-id-cell {
+  font-family: monospace;
+  font-size: 0.9rem;
+  color: var(--primary);
+}
+
+.passenger-names {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.delete-action-btn {
+  background-color: rgba(239, 68, 68, 0.1);
+  color: #fca5a5;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.delete-action-btn:hover {
+  background-color: rgba(239, 68, 68, 0.2);
+}
+
+.no-data {
+  text-align: center;
+  color: var(--text-muted);
+  font-style: italic;
+  padding: 20px;
+}

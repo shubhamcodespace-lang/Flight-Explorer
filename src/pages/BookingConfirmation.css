@@ -1,0 +1,122 @@
+/* c:\My Folder\Project\Flight-Explorer-app\src\pages\BookingConfirmation.css */
+.booking-confirmation-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: transparent;
+  box-shadow: none;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  color: var(--text-main);
+}
+
+.booking-confirmation-header {
+  margin-bottom: 10px;
+  text-align: center;
+  color: var(--text-main);
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.booking-confirmation-subheader {
+  text-align: center;
+  color: var(--text-muted);
+  margin-bottom: 30px;
+  font-size: 1rem;
+}
+
+.booking-confirmation-section {
+  margin-bottom: 30px;
+  padding: 24px;
+  background-color: var(--bg-section);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.booking-confirmation-section.flight-summary {
+  border-left: 4px solid #4ade80;
+}
+
+.booking-confirmation-section-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 10px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.detail-row:last-of-type {
+  border-bottom: none;
+}
+
+.detail-label {
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.detail-value {
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+.passenger-list {
+  list-style: none;
+  padding: 0;
+}
+
+.passenger-item {
+  padding: 12px;
+  background-color: var(--bg-input);
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.view-my-bookings-btn {
+  width: 100%;
+  padding: 18px;
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 30px;
+  box-shadow: 0 10px 15px -3px rgba(99, 102, 241, 0.4);
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+.view-my-bookings-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 20px -3px rgba(99, 102, 241, 0.5);
+}
+
+.no-booking-data-found {
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.payment-summary-total {
+  border-top: 1px solid var(--border);
+  padding-top: 12px;
+  margin-top: 8px;
+  border-bottom: none;
+}
+
+.payment-summary-total .detail-label,
+.payment-summary-total .detail-value {
+  color: var(--text-main);
+  font-weight: 700;
+  font-size: 1.1rem;
+}

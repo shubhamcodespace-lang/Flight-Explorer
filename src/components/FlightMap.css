@@ -1,0 +1,85 @@
+.flight-map-wrapper {
+  position: relative;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.flight-map-container {
+  height: 250px;
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background-color: #000; /* Fallback for when tiles don't load */
+}
+
+.map-placeholder {
+  height: 250px;
+  width: 100%;
+  border-radius: 12px;
+  border: 1px dashed var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  background-color: var(--bg-input);
+  margin-top: 20px;
+}
+
+/* Leaflet popup customization to match theme */
+.leaflet-popup-content-wrapper, .leaflet-popup-tip {
+  background-color: var(--bg-card);
+  color: var(--text-main);
+  border: 1px solid var(--border);
+  box-shadow: none;
+}
+
+.leaflet-popup-close-button {
+  color: var(--text-muted) !important;
+}
+
+.leaflet-popup-close-button:hover {
+  color: var(--text-main) !important;
+}
+
+/* Full Screen Styles */
+.flight-map-wrapper.fullscreen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 9999;
+  background: var(--bg-dark);
+  margin-top: 0;
+  padding: 0;
+}
+
+.flight-map-wrapper.fullscreen .flight-map-container {
+  height: 100%;
+  width: 100%;
+  border-radius: 0;
+  border: none;
+}
+
+.map-fullscreen-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 1000; /* Above map tiles */
+  background: var(--bg-card);
+  color: var(--text-main);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.map-fullscreen-btn:hover {
+  background: var(--bg-section);
+}

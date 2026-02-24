@@ -3,6 +3,8 @@
 :root {
   --bg-dark: #09090b;
   --bg-card: #18181b;
+  --bg-section: #27272a;
+  --bg-input: #09090b;
   --primary: #6366f1;
   --primary-hover: #4f46e5;
   --text-main: #ffffff;
@@ -10,6 +12,20 @@
   --border: rgba(255, 255, 255, 0.1);
   --glass: rgba(24, 24, 27, 0.7);
   --gradient-primary: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+}
+
+[data-theme="light"] {
+  --bg-dark: #f0f4f8;
+  --bg-card: #ffffff;
+  --bg-section: #f8fafc;
+  --bg-input: #ffffff;
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+  --border: #e2e8f0;
+  --glass: rgba(255, 255, 255, 0.8);
+  --gradient-primary: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
 }
 
 body {
@@ -107,6 +123,24 @@ body {
   color: white;
 }
 
+.theme-toggle-btn {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-main);
+  padding: 0.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.theme-toggle-btn:hover {
+  background: rgba(128, 128, 128, 0.1);
+}
+
 /* Login/Signup Page Styles */
 .login-container {
   display: flex;
@@ -115,6 +149,10 @@ body {
   flex: 1;
   width: 100%;
   background: radial-gradient(circle at top right, #1e1b4b 0%, #09090b 40%);
+}
+
+[data-theme="light"] .login-container {
+  background: radial-gradient(circle at top right, #e0e7ff 0%, #f0f4f8 40%);
 }
 
 .login-card {
@@ -126,6 +164,11 @@ body {
   box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
   width: 100%;
   max-width: 400px;
+}
+
+[data-theme="light"] .login-card {
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
 }
 
 .login-title {
@@ -164,6 +207,11 @@ body {
   color: var(--text-main);
   transition: all 0.2s ease;
   box-sizing: border-box;
+}
+
+[data-theme="light"] .login-input {
+  background: #ffffff;
+  border-color: var(--border);
 }
 
 .login-input:focus {
@@ -238,6 +286,11 @@ body {
   align-items: center;
 }
 
+[data-theme="light"] .stat-card {
+  background: #ffffff;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+}
+
 .stat-card:hover {
   transform: translateY(-2px);
   background: rgba(255, 255, 255, 0.05);
@@ -255,4 +308,81 @@ body {
   font-size: 0.9rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
+}
+
+/* Navbar Role Badge */
+.nav-role-badge {
+  font-size: 0.8em;
+  opacity: 0.6;
+  font-weight: normal;
+}
+
+/* Searchable Dropdown Styles */
+.searchable-dropdown-container {
+  position: relative;
+  flex: 1;
+}
+
+.searchable-dropdown-input {
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid #3f3f46;
+  background-color: #09090b;
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.87);
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.searchable-dropdown-input:focus {
+  border-color: #646cff;
+  box-shadow: 0 0 0 2px rgba(100, 108, 255, 0.2);
+}
+
+.searchable-dropdown-list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background-color: #09090b;
+  border: 1px solid #3f3f46;
+  border-radius: 8px;
+  margin-top: 4px;
+  max-height: 200px;
+  overflow-y: auto;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+}
+
+.searchable-dropdown-item {
+  padding: 10px 16px;
+  cursor: pointer;
+  border-bottom: 1px solid #242424;
+  color: rgba(255, 255, 255, 0.87);
+  font-size: 0.9rem;
+  transition: background-color 0.2s;
+}
+
+.searchable-dropdown-item:hover {
+  background-color: #242424;
+}
+
+.searchable-dropdown-item-city {
+  font-weight: 600;
+  color: #fff;
+}
+
+.searchable-dropdown-item-name {
+  font-size: 0.75rem;
+  color: #a1a1aa;
+}
+
+.searchable-dropdown-no-results {
+  padding: 10px 16px;
+  color: #a1a1aa;
 }

@@ -1,0 +1,358 @@
+/* c:\My Folder\Project\Flight-Explorer-app\src\pages\BookingDetails.css */
+.booking-details-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: transparent;
+  box-shadow: none;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  color: var(--text-main);
+}
+
+.booking-details-header {
+  margin-bottom: 30px;
+  text-align: center;
+  color: var(--text-main);
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.booking-details-section {
+  margin-bottom: 30px;
+  padding: 24px;
+  background-color: var(--bg-section);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.booking-details-section.flight-summary {
+  border-left: 4px solid var(--primary);
+}
+
+.booking-details-section-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 10px;
+}
+
+.passenger-row {
+  display: flex;
+  gap: 20px;
+  align-items: flex-end;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.input-group.passenger-name {
+  flex: 2;
+}
+
+.booking-details-input,
+.booking-details-select {
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background-color: var(--bg-input);
+  font-size: 1rem;
+  color: var(--text-main);
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.booking-details-input:focus,
+.booking-details-select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.2);
+}
+
+.remove-passenger-btn {
+  padding: 12px;
+  background-color: rgba(239, 68, 68, 0.1);
+  color: #fca5a5;
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+  height: 45px;
+  width: 45px;
+}
+
+.remove-passenger-btn:hover {
+  background-color: rgba(239, 68, 68, 0.2);
+}
+
+.add-passenger-btn {
+  background-color: transparent;
+  color: var(--primary);
+  border: 2px dashed var(--primary);
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-top: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s;
+}
+
+.add-passenger-btn:hover {
+  background-color: rgba(99, 102, 241, 0.1);
+}
+
+.contact-info-row {
+  display: flex;
+  gap: 20px;
+}
+
+.confirm-booking-btn {
+  width: 100%;
+  padding: 18px;
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 30px;
+  box-shadow: 0 10px 15px -3px rgba(99, 102, 241, 0.4);
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+.confirm-booking-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 20px -3px rgba(99, 102, 241, 0.5);
+}
+
+.price-detail-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  color: var(--text-muted);
+}
+
+.price-detail-row.total {
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: var(--text-main);
+}
+
+/* Modal Styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  backdrop-filter: blur(5px);
+}
+
+.modal-content {
+  background-color: var(--bg-card);
+  padding: 30px;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 450px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  border: 1px solid var(--border);
+  text-align: center;
+}
+
+.modal-title {
+  color: var(--text-main);
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.modal-text {
+  color: var(--text-muted);
+  margin-bottom: 25px;
+}
+
+.modal-total {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: var(--primary);
+  margin-bottom: 30px;
+}
+
+.modal-button-group {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.modal-button {
+  flex: 1;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: white;
+}
+
+.modal-button-success {
+  background-color: #22c55e;
+  box-shadow: 0 5px 10px -3px rgba(34, 197, 94, 0.4);
+}
+
+.modal-button-success:hover {
+  background-color: #16a34a;
+}
+
+.modal-button-failure {
+  background-color: #ef4444;
+  box-shadow: 0 5px 10px -3px rgba(239, 68, 68, 0.4);
+}
+
+.modal-button-failure:hover {
+  background-color: #dc2626;
+}
+
+.payment-error {
+  color: #fca5a5;
+  background-color: rgba(239, 68, 68, 0.1);
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 20px;
+  font-size: 0.9rem;
+}
+
+.modal-cancel-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-top: 25px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  transition: color 0.2s;
+}
+
+.modal-cancel-btn:hover {
+  color: var(--text-main);
+}
+
+.no-flight-selected-message {
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.coupon-section {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  align-items: flex-start;
+  border-top: 1px solid var(--border);
+  padding-top: 15px;
+}
+
+.coupon-input-wrapper {
+  flex: 1;
+}
+
+.coupon-section .booking-details-input,
+.coupon-section .booking-details-select {
+  padding: 8px 12px;
+  font-size: 0.9rem;
+}
+
+.apply-coupon-btn {
+  padding: 8px 16px;
+  background-color: transparent;
+  color: var(--primary);
+  border: 1px solid var(--primary);
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s;
+  font-size: 0.9rem;
+  box-sizing: border-box;
+}
+
+.apply-coupon-btn:hover {
+  background-color: rgba(99, 102, 241, 0.1);
+}
+
+.coupon-section .booking-details-input:disabled,
+.coupon-section .booking-details-select:disabled {
+  background-color: var(--bg-card);
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.remove-coupon-btn {
+  padding: 8px 16px;
+  background-color: rgba(239, 68, 68, 0.1);
+  color: #fca5a5;
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s;
+  font-size: 0.9rem;
+  box-sizing: border-box;
+}
+
+.remove-coupon-btn:hover {
+  background-color: rgba(239, 68, 68, 0.2);
+}
+
+.coupon-message {
+  font-size: 0.85rem;
+  margin-top: 5px;
+}
+
+.coupon-message.success {
+  color: #4ade80;
+}
+
+.coupon-message.error {
+  color: #ef4444;
+}
+
+@media (max-width: 768px) {
+  .booking-details-container {
+    padding: 15px;
+  }
+
+  .passenger-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .contact-info-row {
+    flex-direction: column;
+  }
+
+  .remove-passenger-btn {
+    align-self: flex-end;
+  }
+
+  .coupon-section {
+    flex-direction: column;
+  }
+}
+}
